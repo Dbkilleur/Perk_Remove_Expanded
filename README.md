@@ -1,7 +1,7 @@
 <div align="center">
 
 # Perk Remove - Expanded
-![Version](https://img.shields.io/badge/version-1.0-orange) ![Game](https://img.shields.io/badge/game-Black%20Ops%207-purple) ![Client](https://img.shields.io/badge/client-Kronos-black)
+![Version](https://img.shields.io/github/v/release/Dbkilleur/Perk_Remove_Expanded?color=orange) ![Game](https://img.shields.io/badge/game-Black%20Ops%207-purple) ![Client](https://img.shields.io/badge/client-Kronos-black)
 
 A Black Ops 7 Kronos client mod that allows player to remove and get a refund of a previously bought perk. Works at each perk machine and at the Wunderfizz. Original mod made by Kazuto.
 </div>
