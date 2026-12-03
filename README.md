@@ -19,9 +19,12 @@ Got a perk you didn't wanted from a T.E.D.D. Task? No problem! `Perk Remove - Ex
 
 ## Installation
 1. Go to the [release page](https://github.com/Dbkilleur/Perk_Remove_Expanded/releases) and get the latest version.
-2. Download the `.ZIP` file and extract its content to your game folder: `Call of Duty > _retail_ > cod25 > kronos > mods`. The final path should look like this: `kronos > mods > perk_remove_expanded > [mod's files]`.
-3. In Kronos launcher, make sure the mod is turned on in the `Library` tab.
-4. Start the game, and enjoy!
+2. Download the `.ZIP` file and extract its content to your game folder:
+   `Call of Duty > _retail_ > cod25 > kronos > mods`.
+   The final path should look like this:
+   `kronos > mods > perk_remove_expanded > [mod's files]`.
+4. In Kronos launcher, make sure the mod is turned on in the `Library` tab.
+5. Start the game, and enjoy!
 
 ## Credits
 Built from the original `Perk Remove` mod made by **Kazuto**.
